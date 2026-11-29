@@ -1,13 +1,13 @@
 # Broken Links Report
 
-Generated: 2026-11-22 05:44 UTC
+Generated: 2026-11-29 06:18 UTC
 
 **6 broken link(s) found** out of 65 total URLs in `README.md`.
 
 ## Broken Links
 
-- [ ] `http://wiki.ninux.org/` - Timeout or DNS failure (000)
 - [ ] `https://carc.libre.org.ar/` - Timeout or DNS failure (000)
+- [ ] `https://cnlearning.apc.org/` - Timeout or DNS failure (000)
 - [ ] `https://montelibre.net/` - Timeout or DNS failure (000)
 - [ ] `https://www.awmn.net/` - HTTP 403
 - [ ] `https://www.scn.org/` - Timeout or DNS failure (000)
