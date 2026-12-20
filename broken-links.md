@@ -1,8 +1,8 @@
 # Broken Links Report
 
-Generated: 2026-12-13 12:18 UTC
+Generated: 2026-12-20 04:07 UTC
 
-**7 broken link(s) found** out of 65 total URLs in `README.md`.
+**8 broken link(s) found** out of 65 total URLs in `README.md`.
 
 ## Broken Links
 
@@ -10,6 +10,7 @@ Generated: 2026-12-13 12:18 UTC
 - [ ] `https://commonroom.info/` - HTTP 403
 - [ ] `https://commonroom.info/category/library/` - HTTP 403
 - [ ] `https://montelibre.net/` - Timeout or DNS failure (000)
+- [ ] `https://rhizomatica.org/` - Timeout or DNS failure (000)
 - [ ] `https://www.awmn.net/` - HTTP 403
 - [ ] `https://www.scn.org/` - Timeout or DNS failure (000)
 - [ ] `https://www2.vcn.bc.ca/` - HTTP 403
